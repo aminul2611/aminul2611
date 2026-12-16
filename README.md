@@ -1,26 +1,32 @@
 <p align="center"><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="26" alt="" align="absmiddle"/> <strong>Hey! Nice to see you.</strong></p>
-<h1 align="center">Hi 👋, I'm Aminul Islam</h1>
 
-<p align="center"><img src="./assets/signal.svg" alt="" width="100%"></p>
+<h1 align="center"><img src="./assets/intro.svg" width="100%" alt="Hi 👋, I'm Aminul Islam"></h1>
 
 <h3 align="left"><img src="./assets/focus.svg" alt="" width="27" align="absmiddle"> &nbsp;I have technical experience and interested in -</h3>
 
 <img align="right" alt="Coding" width="38%" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
 
-- Data Science
-- Deep Learning
-- Machine Learning
-- Real Time Video and Audio Analysis
-- Computer vision
-- Natural Language Processing
-- Microcontrollers
-- Robotics
-
-<h3 align="left"><img src="./assets/hobbies.svg" alt="" width="27" align="absmiddle"> &nbsp;My Hobbies and interests -</h3>
-
-<img src="./assets/travel.svg" alt="" width="24" align="absmiddle">&nbsp;Traveling &nbsp;&nbsp; <img src="./assets/sing.svg" alt="" width="24" align="absmiddle">&nbsp;Singing &nbsp;&nbsp; <img src="./assets/cook.svg" alt="" width="24" align="absmiddle">&nbsp;Cooking &nbsp;&nbsp; <img src="./assets/code.svg" alt="" width="24" align="absmiddle">&nbsp;Coding
+<p>
+  <img src="./assets/data.svg" width="24" alt="" align="absmiddle">&nbsp;&nbsp;Data Science<br>
+  <img src="./assets/deep-learning.svg" width="24" alt="" align="absmiddle">&nbsp;&nbsp;Deep Learning<br>
+  <img src="./assets/machine-learning.svg" width="24" alt="" align="absmiddle">&nbsp;&nbsp;Machine Learning<br>
+  <img src="./assets/sound.svg" width="24" alt="" align="absmiddle">&nbsp;&nbsp;Real Time Video and Audio Analysis<br>
+  <img src="./assets/vision.svg" width="24" alt="" align="absmiddle">&nbsp;&nbsp;Computer vision<br>
+  <img src="./assets/language.svg" width="24" alt="" align="absmiddle">&nbsp;&nbsp;Natural Language Processing<br>
+  <img src="./assets/chip.svg" width="24" alt="" align="absmiddle">&nbsp;&nbsp;Microcontrollers<br>
+  <img src="./assets/robot.svg" width="24" alt="" align="absmiddle">&nbsp;&nbsp;Robotics
+</p>
 
 <br clear="all">
+
+<h3 align="center"><img src="./assets/hobbies.svg" alt="" width="27" align="absmiddle"> &nbsp;My Hobbies and interests -</h3>
+
+<p align="center">
+  <img src="./assets/traveling.svg" width="152" alt="Traveling"><img src="./assets/singing.svg" width="152" alt="Singing">
+  <img src="./assets/cooking.svg" width="152" alt="Cooking"><img src="./assets/coding.svg" width="152" alt="Coding">
+</p>
+
+<p align="center"><img src="./assets/signal.svg" alt="" width="52%"></p>
 
 <h3 align="center"><img src="./assets/tools.svg" alt="" width="27" align="absmiddle"> &nbsp;Languages and Tools:</h3>
 

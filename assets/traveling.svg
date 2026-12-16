@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="166" height="96" viewBox="-4 -4 166 96">
+  <title>Traveling</title>
+  <rect width="158" height="88" rx="14" fill="#dcf7f2"/>
+  <circle cx="79" cy="32" r="24" fill="#a9ecdc"/>
+  <g stroke="#076957" color="#076957" fill="none" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round"><path d="M38 48q-10-5-3-12 6-6 12 0t12-1" stroke-dasharray="2 4" stroke-width="1.6"/><path d="m56 24 6-2 11 3 14-12q5-4 8-1t-1 8L81 32l2 14-5 4-7-13-9 6v5l-4 2-3-7-6-5 4-2 5 1 8-7Z" fill="white" transform="translate(5 -1)"/><path d="M100 37h22c0-3-2-4-5-4-1-8-10-8-11 0-4-1-6 1-6 4Z" stroke-width="1.5"/></g>
+  <text x="79" y="75" fill="#076957" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" text-anchor="middle">Traveling</text>
+</svg>

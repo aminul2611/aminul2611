@@ -70,21 +70,26 @@
 ---
 
 <p align="center">
-  <a href="https://github.com/aminul2611"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aminul2611&theme=tokyonight" width="100%" alt="Aminul Islam GitHub activity graph"></a>
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=aminul2611&hide_border=true&border_radius=12&background=050F2C&stroke=284569&ring=31DCA1&fire=FFB945&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=49E2B2&sideLabels=60CDFF&dates=B9C9E2&disable_animations=true&card_width=495&card_height=180">
+    <img width="700" src="https://github-readme-streak-stats.herokuapp.com/?user=aminul2611&hide_border=true&border_radius=12&background=050F2C&stroke=284569&ring=31DCA1&fire=FFB945&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=49E2B2&sideLabels=60CDFF&dates=B9C9E2&disable_animations=true&card_width=700&card_height=170" alt="Total contributions, current streak and longest streak">
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=aminul2611&show_icons=true&locale=en&layout=compact&theme=tokyonight" width="40%" alt="Most used languages">
-  <img src="https://github-readme-stats.vercel.app/api?username=aminul2611&show_icons=true&locale=en&theme=tokyonight" width="57%" alt="GitHub statistics for aminul2611">
+  <img width="344" src="https://github-readme-stats.vercel.app/api?username=aminul2611&disable_animations=true&hide_border=true&bg_color=050F2C&title_color=55DBCB&text_color=F4F8FF&icon_color=53BEFF&border_radius=12&show_icons=true&line_height=39&card_width=440&ring_color=37DBAE&custom_title=GitHub%20Stats" alt="GitHub statistics for aminul2611">
+  &nbsp;
+  <img width="344" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aminul2611&disable_animations=true&hide_border=true&bg_color=050F2C&title_color=55DBCB&text_color=F4F8FF&icon_color=53BEFF&border_radius=12&layout=donut&langs_count=6&card_width=340" alt="Most used languages">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aminul2611&&theme=tokyonight" width="72%" alt="GitHub contribution streak for aminul2611">
+  <a href="https://github.com/aminul2611"><img width="700" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aminul2611&theme=algolia" alt="Aminul Islam GitHub activity graph"></a>
 </p>
 
 <h3 align="center">❤ Views and Followers</h3>
 
 <p align="center">
-  <a href="https://github.com/Meghna-DAS/github-profile-views-counter"><img src="https://komarev.com/ghpvc/?username=aminul2611" alt="Profile views"></a>
-  <a href="https://github.com/aminul2611?tab=followers"><img src="https://img.shields.io/github/followers/aminul2611?label=Followers&style=social" alt="GitHub followers"></a>
+  <a href="https://github.com/Meghna-DAS/github-profile-views-counter"><img src="https://komarev.com/ghpvc/?username=aminul2611&label=Profile%20views&color=087F8C&style=for-the-badge" alt="Profile views"></a>
+  &nbsp;
+  <a href="https://github.com/aminul2611?tab=followers"><img src="https://img.shields.io/github/followers/aminul2611?label=Followers&style=for-the-badge&color=2867BA" alt="GitHub followers"></a>
 </p>

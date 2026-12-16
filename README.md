@@ -1,64 +1,83 @@
-<img src="./assets/desk.png" width="100%" alt="Hello, I’m Aminul Islam from Bangladesh. A pixel art desk with a vintage computer, a mug of tea and a black cat beside a moonlit window.">
+<h3 align="center"><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Hey! Nice to see you.</h3>
+<h1 align="center">Hi 👋, I'm Aminul Islam</h1>
+
+### I have technical experience and interested in -
+
+<img align="right" alt="Coding" width="38%" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
+
+- Data Science
+- Deep Learning
+- Machine Learning
+- Real Time Video and Audio Analysis
+- Computer vision
+- Natural Language Processing
+- Microcontrollers
+- Robotics
+
+### My Hobbies and interests -
+
+`Traveling` &nbsp; `Singing` &nbsp; `Cooking` &nbsp; `Coding`
+
+<br clear="all">
+
+<h3 align="center">Languages and Tools:</h3>
 
 <p align="center">
-  I’m Aminul Islam, a developer from Bangladesh.<br>
-  I build campus tools and interactive algorithm demos.
+  <a href="https://www.java.com"><img src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png" width="40" height="40" alt="Java" title="Java"></a>&nbsp;
+  <a href="https://reactjs.org/"><img src="https://img.icons8.com/color/48/000000/react-native.png" width="40" height="40" alt="React" title="React"></a>&nbsp;
+  <a href="https://spring.io/projects/spring-boot"><img src="https://img.icons8.com/color/48/000000/spring-logo.png" width="40" height="40" alt="Spring Boot" title="Spring Boot"></a>&nbsp;
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.icons8.com/color/48/000000/javascript.png" width="40" height="40" alt="JavaScript" title="JavaScript"></a>&nbsp;
+  <a href="https://www.w3.org/html/"><img src="https://img.icons8.com/color/48/000000/html-5.png" width="40" height="40" alt="HTML5" title="HTML5"></a>&nbsp;
+  <a href="https://www.w3schools.com/css/"><img src="https://img.icons8.com/color/48/000000/css3.png" width="40" height="40" alt="CSS3" title="CSS3"></a>&nbsp;
+  <a href="https://getbootstrap.com"><img src="https://img.icons8.com/color/48/000000/bootstrap.png" width="40" height="40" alt="Bootstrap" title="Bootstrap"></a>&nbsp;
+  <a href="https://www.python.org"><img src="https://img.icons8.com/color/48/000000/python.png" width="40" height="40" alt="Python" title="Python"></a>&nbsp;
+  <a href="https://nodejs.org"><img src="https://img.icons8.com/color/48/000000/nodejs.png" width="40" height="40" alt="Node.js" title="Node.js"></a>&nbsp;
+  <a href="https://www.mysql.com/"><img src="https://img.icons8.com/fluent/50/000000/mysql-logo.png" width="40" height="40" alt="MySQL" title="MySQL"></a>
 </p>
-
-<p align="center"><strong>Pick a disk to open a project</strong></p>
-
 <p align="center">
-  <a href="https://github.com/aminul2611/PathLab"><img src="./assets/pathlab.png" width="29%" alt="01 · Open PathLab"></a>&nbsp;&nbsp;
-  <a href="https://github.com/aminul2611/Teacher-Consultation-Booking-System"><img src="./assets/campusconnect.png" width="29%" alt="02 · Open CampusConnect"></a>&nbsp;&nbsp;
-  <a href="https://github.com/aminul2611/Student_Attendance_System"><img src="./assets/smart-campus.png" width="29%" alt="03 · Open Smart Campus"></a>
+  <a href="https://www.mongodb.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="40" height="40" alt="MongoDB" title="MongoDB"></a>&nbsp;
+  <a href="https://firebase.google.com/"><img src="https://img.icons8.com/color/48/000000/firebase.png" width="40" height="40" alt="Firebase" title="Firebase"></a>&nbsp;
+  <a href="https://postman.com"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="40" height="40" alt="Postman" title="Postman"></a>&nbsp;
+  <a href="https://git-scm.com/"><img src="https://img.icons8.com/color/48/000000/git.png" width="40" height="40" alt="Git" title="Git"></a>&nbsp;
+  <a href="https://www.jenkins.io"><img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" width="40" height="40" alt="Jenkins" title="Jenkins"></a>&nbsp;
+  <a href="https://redux.js.org"><img src="https://img.icons8.com/color/48/000000/redux.png" width="40" height="40" alt="Redux" title="Redux"></a>&nbsp;
+  <a href="https://www.arduino.cc"><img src="https://img.icons8.com/color/48/000000/arduino.png" width="40" height="40" alt="Arduino" title="Arduino"></a>&nbsp;
+  <a href="https://www.circuit.com"><img src="https://img.icons8.com/color/48/000000/circuit.png" width="40" height="40" alt="Circuit" title="Circuit"></a>&nbsp;
+  <a href="https://expressjs.com"><img src="https://img.icons8.com/color/48/000000/express.png" width="40" height="40" alt="Express" title="Express"></a>&nbsp;
+  <a href="https://www.gnu.org/software/bash/"><img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" width="40" height="40" alt="Bash" title="Bash"></a>
 </p>
-
-`01` **[PathLab](https://github.com/aminul2611/PathLab)** · Draw a graph, trace the shortest path, or test a finite automaton offline.
-
-`02` **[CampusConnect](https://github.com/aminul2611/Teacher-Consultation-Booking-System)** · Find time to meet a teacher, propose a new slot, and save follow-up notes.
-
-`03` **[Smart Campus](https://github.com/aminul2611/Student_Attendance_System)** · Check in with a QR code, track class tasks, and review attendance.
+<p align="center">
+  <a href="https://www.docker.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="40" height="40" alt="Docker" title="Docker"></a>&nbsp;
+  <a href="https://flask.palletsprojects.com/"><img src="https://img.icons8.com/fluency/48/flask.png" width="40" height="40" alt="Flask" title="Flask"></a>&nbsp;
+  <a href="https://heroku.com"><img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" width="40" height="40" alt="Heroku" title="Heroku"></a>&nbsp;
+  <a href="https://www.linux.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40" height="40" alt="Linux" title="Linux"></a>&nbsp;
+  <a href="https://opencv.org/"><img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" width="40" height="40" alt="OpenCV" title="OpenCV"></a>&nbsp;
+  <a href="https://pytorch.org/"><img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" width="40" height="40" alt="PyTorch" title="PyTorch"></a>&nbsp;
+  <a href="https://scikit-learn.org/"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="40" height="40" alt="scikit-learn" title="scikit-learn"></a>&nbsp;
+  <a href="https://www.tensorflow.org"><img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" width="40" height="40" alt="TensorFlow" title="TensorFlow"></a>&nbsp;
+  <a href="https://code.visualstudio.com/"><img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" width="40" height="40" alt="Visual Studio Code" title="Visual Studio Code"></a>&nbsp;
+  <a href="https://git-scm.com/"><img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" width="40" height="40" alt="Git" title="Git"></a>&nbsp;
+  <a href="https://github.com/"><img src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" width="40" height="40" alt="GitHub" title="GitHub"></a>
+</p>
 
 ---
 
-<details>
-<summary><strong>Open the toolbox</strong></summary>
+<p align="center">
+  <a href="https://github.com/aminul2611"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aminul2611&theme=tokyonight" width="100%" alt="Aminul Islam GitHub activity graph"></a>
+</p>
 
-I use **JavaScript and SVG** for PathLab’s diagrams. In CampusConnect, a **Python** server handles booking requests over **JSON-RPC**. Smart Campus uses **Flask and SQLite** for class records.
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=aminul2611&show_icons=true&locale=en&layout=compact&theme=tokyonight" width="40%" alt="Most used languages">
+  <img src="https://github-readme-stats.vercel.app/api?username=aminul2611&show_icons=true&locale=en&theme=tokyonight" width="57%" alt="GitHub statistics for aminul2611">
+</p>
 
-I also work with React, Node.js, Java, Spring Boot, MySQL, MongoDB, Firebase, Git, Linux, and Docker.
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aminul2611&&theme=tokyonight" width="72%" alt="GitHub contribution streak for aminul2611">
+</p>
 
-</details>
+<h3 align="center">❤ Views and Followers</h3>
 
-<details>
-<summary><strong>Read about me</strong></summary>
-
-I’m curious about how machines understand images, audio, and language. I explore these questions with OpenCV, PyTorch, TensorFlow, and scikit-learn.
-
-I also enjoy robotics and Arduino projects. Away from the keyboard, I like traveling, singing, and cooking.
-
-</details>
-
-<details>
-<summary><strong>Pet the cat</strong></summary>
-
-<p align="center"><img src="./assets/purr.png" width="420" alt="The cat purrs and types 101101."></p>
-
-The cat walked across the keyboard and typed `101101`. Your machine starts in the even state and switches states for every `1`. Only the even state accepts. **Does the cat get in?**
-
-<details>
-<summary>Check your answer</summary>
-
-**Yes!** The cat typed four ones. Read the states from left to right, starting before the first bit.
-
-```text
-Input       1   0   1   1   0   1
-State   E → O → O → E → O → O → E
-```
-
-Try adding one more `1` in [PathLab](https://github.com/aminul2611/PathLab) under **Binary DFA**. The extra bit leaves the machine in the odd state.
-
-</details>
-</details>
-
-<p align="center"><a href="https://github.com/aminul2611?tab=repositories">Browse all repositories →</a></p>
+<p align="center">
+  <a href="https://github.com/Meghna-DAS/github-profile-views-counter"><img src="https://komarev.com/ghpvc/?username=aminul2611" alt="Profile views"></a>
+  <a href="https://github.com/aminul2611?tab=followers"><img src="https://img.shields.io/github/followers/aminul2611?label=Followers&style=social" alt="GitHub followers"></a>
+</p>

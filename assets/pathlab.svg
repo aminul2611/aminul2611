@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="104" viewBox="0 0 160 104">
+  <title>PathLab · a six-node graph</title>
+  <defs>
+    <radialGradient id="sky" cy="1" r="1"><stop stop-color="#285873"/><stop offset="1" stop-color="#101631"/></radialGradient>
+    <g id="node"><circle r="6" stroke="#88f6e8" stroke-width="2.5" fill="#142343"/><circle r="2" fill="#adfff7"/></g>
+  </defs>
+  <rect width="160" height="104" rx="13" fill="url(#sky)"/>
+  <path fill="#d4edff" d="M18 24h2v2h-2zm110 57h2v2h-2zm14-66h2v2h-2zM78 34h2v2h-2zM46 86h2v2h-2zM18 77h2v2h-2z"/>
+  <path d="M23 61L52 23 61 64M52 23L99 30M91 78L136 53" stroke="#9ba5e2" stroke-width="2" fill="none"/>
+  <path d="M23 61L61 64 91 78 99 30 136 53" stroke="#80f3e4" stroke-width="3" fill="none"/>
+  <use href="#node" x="23" y="61"/><use href="#node" x="61" y="64"/><use href="#node" x="91" y="78"/><use href="#node" x="99" y="30"/>
+  <circle cx="52" cy="23" r="5" fill="#cdccff"/>
+  <circle cx="136" cy="53" r="15" fill="#ffcb77" opacity=".18"/><circle cx="136" cy="53" r="8" fill="#ffcc85"/>
+</svg>

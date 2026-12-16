@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="104" viewBox="0 0 160 104">
+  <title>CampusConnect · a confirmed appointment</title>
+  <defs>
+    <radialGradient id="sky" cy="1" r="1"><stop stop-color="#79496f"/><stop offset="1" stop-color="#121636"/></radialGradient>
+  </defs>
+  <rect width="160" height="104" rx="13" fill="url(#sky)"/>
+  <path fill="#ffcc85" d="M22 27q1 7 7 8-6 1-7 8-1-7-7-8 6-1 7-8M135 23h2v2h-2zM18 76h2v2h-2zM85 91h2v2h-2zM143 61h2v2h-2z"/>
+  <rect x="39" y="22" width="75" height="59" rx="9" fill="#fff1cf"/>
+  <path d="M39 41V31a9 9 0 0 1 9-9h57a9 9 0 0 1 9 9v10Z" fill="#ff917c"/>
+  <path d="M56 17v11m41-11v11" stroke-linecap="round" stroke-width="6" stroke="#ffe2a4"/>
+  <path stroke="#875078" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 13" d="M54 52h45M54 66h30"/>
+  <circle cx="111" cy="70" r="20" fill="#142343" stroke="#83f6e5" stroke-width="3"/>
+  <path d="M102 70l6 6 12-13" fill="none" stroke="#83f6e5" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

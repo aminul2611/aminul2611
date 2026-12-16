@@ -1,78 +1,67 @@
-<h1 align="center"><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Hey! Nice to see you.</h1>
-<h1 align="center">Hi 👋, I'm Aminul Islam</h1>
-<h3 align="center"></h3>
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
+<img src="./assets/river.svg" width="100%" alt="Aminul Islam, Bangladesh. Web development and machine learning. A constellation traces the shortest path above a river at sunset.">
 
+I build web apps for students and teachers. I also like turning algorithms into something you can draw, change, and watch one step at a time.
 
+<details>
+<summary><strong>Why does the constellation above take the long way around?</strong></summary>
 
-### I have technical experience and interested in -
-* Data Science
-* Deep Learning
-* Machine Learning
-* Real Time Video and Audio Analysis
-* Computer vision 
-* Natural Language Processing 
-* Microcontrollers 
-* Robotics
+The six stars come from the example graph in [PathLab](https://github.com/aminul2611/PathLab). Both three-hop routes cost more than the four-hop route.
 
-### My Hobbies and interests -
-* Traveling
-* Singing
-* Cooking
-* Coding
+| Route | Hops | Cost |
+| --- | ---: | ---: |
+| 1 → 2 → 4 → 6 | 3 | 4 + 5 + 2 = 11 |
+| 1 → 3 → 5 → 6 | 3 | 2 + 3 + 6 = 11 |
+| 1 → 3 → 5 → 4 → 6 | 4 | **2 + 3 + 1 + 2 = 8** |
 
+The mint line follows Dijkstra’s choice. Try changing the weight of edge 5 → 6 from 6 to 1. Which route wins now?
 
+</details>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-    <a href="https://www.java.com" target="_blank"> <img src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png"/> </a>
-    <a href="https://reactjs.org/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/react-native.png"/> </a>
-    <a href="https://spring.io/projects/spring-boot" target="_blank"> <img src="https://img.icons8.com/color/48/000000/spring-logo.png"/> </a> 
-    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://img.icons8.com/color/48/000000/javascript.png"/> </a> 
-    <a href="https://www.w3.org/html/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/html-5.png"/> </a> 
-    <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/css3.png"/> </a> 
-    <a href="https://getbootstrap.com" target="_blank"> <img src="https://img.icons8.com/color/48/000000/bootstrap.png"/> </a> 
-    <a href="https://www.python.org" target="_blank"> <img src="https://img.icons8.com/color/48/000000/python.png"/> </a> 
-    <a style="padding-right:8px;" href="https://nodejs.org" target="_blank"> <img src="https://img.icons8.com/color/48/000000/nodejs.png"/> </a> 
-    <a style="padding-right:8px;" href="https://www.mysql.com/" target="_blank"> <img src="https://img.icons8.com/fluent/50/000000/mysql-logo.png"/> </a>
-    <a href="https://www.mongodb.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="48" height="48"/> </a> 
-    <a href="https://firebase.google.com/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/firebase.png"/> </a> 
-    <a href="https://postman.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="45" height="45"/> </a>   
-    <a href="https://git-scm.com/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/git.png"/> </a> 
-    <a href="https://www.jenkins.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="48" height="48"/> </a> 
-    <a href="https://redux.js.org" target="_blank"> <img src="https://img.icons8.com/color/48/000000/redux.png"/> </a>
-    <a href="https://www.arduino.cc" target="_blank"> <img src="https://img.icons8.com/color/48/000000/arduino.png"/> </a>
-    <a href="https://www.circuit.com" target="_blank"> <img src="https://img.icons8.com/color/48/000000/circuit.png"/> </a>
-    <a href="https://expressjs.com" target="_blank"> <img src="https://img.icons8.com/color/48/000000/express.png" alt="express" width="40" height="40"/> </a>
-    <a href="https://www.gnu.org/software/bash/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> 
-<a href="https://www.docker.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> 
-<a href="https://flask.palletsprojects.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> 
-<a href="https://heroku.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> 
-<a href="https://www.linux.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> 
-<a href="https://opencv.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> 
-<a href="https://pytorch.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> 
-<a href="https://scikit-learn.org/" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> 
-<a href="https://www.tensorflow.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a>
-<a href="https://code.visualstudio.com/" target="_blank"> <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" alt="Visual Studio Code" width="40" height="40"/> </a>
-<a href="" target="_blank"> <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" alt="Git" width="40" height="40"/> </a>
-<a href="https://github.com/" target="_blank"> <img src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" alt="Github" width="40" height="40"/> </a>
-</p>
+## Selected projects
 
+<table>
+  <tr>
+    <td width="22%" align="center"><a href="https://github.com/aminul2611/PathLab"><img src="./assets/pathlab.svg" width="140" alt="PathLab"></a></td>
+    <td>
+      <strong><a href="https://github.com/aminul2611/PathLab">PathLab</a></strong><br>
+      Draw a graph, trace a shortest path, or design a finite automaton. Everything runs offline in your browser.<br>
+      <code>JavaScript</code> <code>SVG</code> <code>HTML</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="22%" align="center"><a href="https://github.com/aminul2611/Teacher-Consultation-Booking-System"><img src="./assets/campusconnect.svg" width="140" alt="CampusConnect"></a></td>
+    <td>
+      <strong><a href="https://github.com/aminul2611/Teacher-Consultation-Booking-System">CampusConnect</a></strong><br>
+      Students and teachers can agree on a meeting time, reschedule, and keep follow-up notes in one place.<br>
+      <code>Python</code> <code>JSON-RPC</code> <code>SQLite</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="22%" align="center"><a href="https://github.com/aminul2611/Student_Attendance_System"><img src="./assets/smart-campus.svg" width="140" alt="Smart Campus"></a></td>
+    <td>
+      <strong><a href="https://github.com/aminul2611/Student_Attendance_System">Smart Campus</a></strong><br>
+      Students can scan a QR code to check in and track assignments. Teachers can review attendance and export class records.<br>
+      <code>Flask</code> <code>SQLite</code> <code>JavaScript</code>
+    </td>
+  </tr>
+</table>
 
-[![Sarthak's GitHub activity graph](https://activity-graph.herokuapp.com/graph?username=aminul2611&&theme=xcode)](https://github.com/aminul2611)
+[Explore all my repositories →](https://github.com/aminul2611?tab=repositories)
 
- ![Snake animation](https://github.com/rafaballerini/rafaballerini/blob/output/github-contribution-grid-snake.svg)
+## Beyond the projects
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=aminul2611&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="aminul2611" /></p>
+I’m interested in how machines interpret **images, audio, and text**. I also enjoy working with microcontrollers and exploring robotics.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=aminul2611&show_icons=true&locale=en&theme=tokyonight" alt="rechard" /></p>
+<details>
+<summary><strong>Languages and tools I work with</strong></summary>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=aminul2611&&theme=tokyonight" alt="aminul2611" /></p>
+| Area | Tools |
+| --- | --- |
+| Web development | JavaScript, React, Node.js, Express, Python, Flask, Java, Spring Boot |
+| Data and machine learning | OpenCV, PyTorch, TensorFlow, scikit-learn |
+| Storage | SQLite, MySQL, MongoDB, Firebase |
+| Development and hardware | Git, Linux, Docker, Postman, Arduino |
 
+</details>
 
-
-## ❤ Views and Followers
-<a href="https://github.com/Meghna-DAS/github-profile-views-counter">
-    <img src="https://komarev.com/ghpvc/?username=aminul2611">
-</a>
-<a href="https://github.com/aminul2611?tab=followers"><img src="https://img.shields.io/github/followers/aminul2611?label=Followers&style=social" alt="GitHub Badge"></a>
+When I’m away from the keyboard, I enjoy traveling, singing, and cooking.

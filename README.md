@@ -1,67 +1,64 @@
-<img src="./assets/river.svg" width="100%" alt="Aminul Islam, Bangladesh. Web development and machine learning. A constellation traces the shortest path above a river at sunset.">
+<img src="./assets/desk.png" width="100%" alt="Hello, I’m Aminul Islam from Bangladesh. A pixel art desk with a vintage computer, a mug of tea and a black cat beside a moonlit window.">
 
-I build web apps for students and teachers. I also like turning algorithms into something you can draw, change, and watch one step at a time.
+<p align="center">
+  I’m Aminul Islam, a developer from Bangladesh.<br>
+  I build campus tools and interactive algorithm demos.
+</p>
+
+<p align="center"><strong>Pick a disk to open a project</strong></p>
+
+<p align="center">
+  <a href="https://github.com/aminul2611/PathLab"><img src="./assets/pathlab.png" width="29%" alt="01 · Open PathLab"></a>&nbsp;&nbsp;
+  <a href="https://github.com/aminul2611/Teacher-Consultation-Booking-System"><img src="./assets/campusconnect.png" width="29%" alt="02 · Open CampusConnect"></a>&nbsp;&nbsp;
+  <a href="https://github.com/aminul2611/Student_Attendance_System"><img src="./assets/smart-campus.png" width="29%" alt="03 · Open Smart Campus"></a>
+</p>
+
+`01` **[PathLab](https://github.com/aminul2611/PathLab)** · Draw a graph, trace the shortest path, or test a finite automaton offline.
+
+`02` **[CampusConnect](https://github.com/aminul2611/Teacher-Consultation-Booking-System)** · Find time to meet a teacher, propose a new slot, and save follow-up notes.
+
+`03` **[Smart Campus](https://github.com/aminul2611/Student_Attendance_System)** · Check in with a QR code, track class tasks, and review attendance.
+
+---
 
 <details>
-<summary><strong>Why does the constellation above take the long way around?</strong></summary>
+<summary><strong>Open the toolbox</strong></summary>
 
-The six stars come from the example graph in [PathLab](https://github.com/aminul2611/PathLab). Both three-hop routes cost more than the four-hop route.
+I use **JavaScript and SVG** for PathLab’s diagrams. In CampusConnect, a **Python** server handles booking requests over **JSON-RPC**. Smart Campus uses **Flask and SQLite** for class records.
 
-| Route | Hops | Cost |
-| --- | ---: | ---: |
-| 1 → 2 → 4 → 6 | 3 | 4 + 5 + 2 = 11 |
-| 1 → 3 → 5 → 6 | 3 | 2 + 3 + 6 = 11 |
-| 1 → 3 → 5 → 4 → 6 | 4 | **2 + 3 + 1 + 2 = 8** |
-
-The mint line follows Dijkstra’s choice. Try changing the weight of edge 5 → 6 from 6 to 1. Which route wins now?
+I also work with React, Node.js, Java, Spring Boot, MySQL, MongoDB, Firebase, Git, Linux, and Docker.
 
 </details>
 
-## Selected projects
-
-<table>
-  <tr>
-    <td width="22%" align="center"><a href="https://github.com/aminul2611/PathLab"><img src="./assets/pathlab.svg" width="140" alt="PathLab"></a></td>
-    <td>
-      <strong><a href="https://github.com/aminul2611/PathLab">PathLab</a></strong><br>
-      Draw a graph, trace a shortest path, or design a finite automaton. Everything runs offline in your browser.<br>
-      <code>JavaScript</code> <code>SVG</code> <code>HTML</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="22%" align="center"><a href="https://github.com/aminul2611/Teacher-Consultation-Booking-System"><img src="./assets/campusconnect.svg" width="140" alt="CampusConnect"></a></td>
-    <td>
-      <strong><a href="https://github.com/aminul2611/Teacher-Consultation-Booking-System">CampusConnect</a></strong><br>
-      Students and teachers can agree on a meeting time, reschedule, and keep follow-up notes in one place.<br>
-      <code>Python</code> <code>JSON-RPC</code> <code>SQLite</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="22%" align="center"><a href="https://github.com/aminul2611/Student_Attendance_System"><img src="./assets/smart-campus.svg" width="140" alt="Smart Campus"></a></td>
-    <td>
-      <strong><a href="https://github.com/aminul2611/Student_Attendance_System">Smart Campus</a></strong><br>
-      Students can scan a QR code to check in and track assignments. Teachers can review attendance and export class records.<br>
-      <code>Flask</code> <code>SQLite</code> <code>JavaScript</code>
-    </td>
-  </tr>
-</table>
-
-[Explore all my repositories →](https://github.com/aminul2611?tab=repositories)
-
-## Beyond the projects
-
-I’m interested in how machines interpret **images, audio, and text**. I also enjoy working with microcontrollers and exploring robotics.
-
 <details>
-<summary><strong>Languages and tools I work with</strong></summary>
+<summary><strong>Read about me</strong></summary>
 
-| Area | Tools |
-| --- | --- |
-| Web development | JavaScript, React, Node.js, Express, Python, Flask, Java, Spring Boot |
-| Data and machine learning | OpenCV, PyTorch, TensorFlow, scikit-learn |
-| Storage | SQLite, MySQL, MongoDB, Firebase |
-| Development and hardware | Git, Linux, Docker, Postman, Arduino |
+I’m curious about how machines understand images, audio, and language. I explore these questions with OpenCV, PyTorch, TensorFlow, and scikit-learn.
+
+I also enjoy robotics and Arduino projects. Away from the keyboard, I like traveling, singing, and cooking.
 
 </details>
 
-When I’m away from the keyboard, I enjoy traveling, singing, and cooking.
+<details>
+<summary><strong>Pet the cat</strong></summary>
+
+<p align="center"><img src="./assets/purr.png" width="420" alt="The cat purrs and types 101101."></p>
+
+The cat walked across the keyboard and typed `101101`. Your machine starts in the even state and switches states for every `1`. Only the even state accepts. **Does the cat get in?**
+
+<details>
+<summary>Check your answer</summary>
+
+**Yes!** The cat typed four ones. Read the states from left to right, starting before the first bit.
+
+```text
+Input       1   0   1   1   0   1
+State   E → O → O → E → O → O → E
+```
+
+Try adding one more `1` in [PathLab](https://github.com/aminul2611/PathLab) under **Binary DFA**. The extra bit leaves the machine in the odd state.
+
+</details>
+</details>
+
+<p align="center"><a href="https://github.com/aminul2611?tab=repositories">Browse all repositories →</a></p>

@@ -85,11 +85,3 @@
 <p align="center">
   <a href="https://github.com/aminul2611"><img width="700" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aminul2611&theme=algolia" alt="Aminul Islam GitHub activity graph"></a>
 </p>
-
-<h3 align="center">❤ Views and Followers</h3>
-
-<p align="center">
-  <a href="https://github.com/Meghna-DAS/github-profile-views-counter"><img src="https://komarev.com/ghpvc/?username=aminul2611&label=Profile%20views&color=087F8C&style=for-the-badge" alt="Profile views"></a>
-  &nbsp;
-  <a href="https://github.com/aminul2611?tab=followers"><img src="https://img.shields.io/github/followers/aminul2611?label=Followers&style=for-the-badge&color=2867BA" alt="GitHub followers"></a>
-</p>
